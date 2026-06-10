@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 60 14% 98%; /* #FAFAF8 */
+    --foreground: 0 0% 12%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 12%;
+    --primary: 0 0% 12%;
+    --primary-foreground: 60 14% 98%;
+    --secondary: 60 5% 94%;
+    --secondary-foreground: 0 0% 12%;
+    --muted: 60 5% 94%;
+    --muted-foreground: 0 0% 42%;
+    --accent: 60 5% 92%;
+    --accent-foreground: 0 0% 12%;
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 0 0% 90%; /* ~#E5E5E5 */
+    --input: 0 0% 90%;
+    --ring: 0 0% 12%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-paper text-ink antialiased;
+    /* textura sutil de papel */
+    background-image: radial-gradient(
+      circle at 1px 1px,
+      rgba(0, 0, 0, 0.025) 1px,
+      transparent 0
+    );
+    background-size: 24px 24px;
+  }
+}
+
+@layer utilities {
+  /* esconde a scrollbar do carrossel mantendo o scroll */
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
